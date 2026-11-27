@@ -1,0 +1,333 @@
+/* Pixellize URL & Metadata Exporter - admin UI */
+
+.pixellize-url-exporter-wrap {
+	max-width: 1100px;
+}
+
+.pixellize-url-exporter-wrap h1 {
+	margin-bottom: 16px;
+}
+
+/* Outer panel */
+.pixellize-url-exporter-panel {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 24px 28px;
+}
+
+.pixellize-url-exporter-form {
+	margin: 0;
+}
+
+/* Two-column row */
+.pixellize-url-exporter-row {
+	display: flex;
+	gap: 24px;
+	padding: 14px 0;
+	align-items: flex-start;
+}
+
+.pixellize-url-exporter-row + .pixellize-url-exporter-row {
+	border-top: none;
+}
+
+.pixellize-url-exporter-row-label {
+	flex: 0 0 220px;
+	font-weight: 700;
+	font-size: 14px;
+	color: #1d2327;
+	padding-top: 4px;
+	line-height: 1.5;
+}
+
+.pixellize-url-exporter-row-control {
+	flex: 1;
+	min-width: 0;
+}
+
+/* Vertical option list */
+.pixellize-url-exporter-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pixellize-url-exporter-list li {
+	margin: 0 0 4px;
+	padding: 0;
+}
+
+.pixellize-url-exporter-list label {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	color: #1d2327;
+	cursor: pointer;
+	line-height: 1.6;
+}
+
+.pixellize-url-exporter-list input[type="radio"],
+.pixellize-url-exporter-list input[type="checkbox"] {
+	margin: 0;
+}
+
+/* Show / hide links */
+.pixellize-url-exporter-link-toggle {
+	display: inline-block;
+	color: #2271b1;
+	text-decoration: underline;
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.pixellize-url-exporter-link-toggle:hover {
+	color: #135e96;
+}
+
+/* Subpanel (filter / advanced) */
+.pixellize-url-exporter-subpanel {
+	margin-top: 14px;
+	padding: 16px 18px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.pixellize-url-exporter-subpanel[hidden] {
+	display: none;
+}
+
+.pixellize-url-exporter-subrow {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+	padding: 10px 0;
+}
+
+.pixellize-url-exporter-subrow + .pixellize-url-exporter-subrow {
+	border-top: 1px solid #e0e0e0;
+}
+
+.pixellize-url-exporter-sublabel {
+	flex: 0 0 140px;
+	font-weight: 600;
+	font-size: 13px;
+	color: #1d2327;
+	padding-top: 6px;
+}
+
+.pixellize-url-exporter-subcontrol {
+	flex: 1;
+	min-width: 0;
+}
+
+/* Date range */
+.pixellize-url-exporter-date-field {
+	display: inline-flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-right: 16px;
+}
+
+.pixellize-url-exporter-date-field span {
+	font-size: 12px;
+	color: #646970;
+}
+
+.pixellize-url-exporter-date-field input[type="date"] {
+	min-width: 160px;
+}
+
+/* Inline radio row (featured image filter) */
+.pixellize-url-exporter-radio-row {
+	display: flex;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+
+.pixellize-url-exporter-radio-row label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+	font-size: 13px;
+}
+
+/* Taxonomy term filter */
+.pixellize-url-exporter-tax-select {
+	min-width: 240px;
+	margin-bottom: 8px;
+}
+
+.pixellize-url-exporter-tax-wrap[hidden] {
+	display: none;
+}
+
+.pixellize-url-exporter-tax-search {
+	width: 100%;
+	max-width: 400px;
+	margin-bottom: 8px;
+}
+
+.pixellize-url-exporter-tax-list {
+	max-height: 220px;
+	overflow-y: auto;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 4px;
+	max-width: 400px;
+}
+
+.pixellize-url-exporter-tax-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	font-size: 13px;
+	color: #1d2327;
+	cursor: pointer;
+	border-radius: 3px;
+}
+
+.pixellize-url-exporter-tax-item:hover {
+	background: #f6f7f7;
+}
+
+.pixellize-url-exporter-tax-item.is-hidden {
+	display: none;
+}
+
+.pixellize-url-exporter-tax-item input[type="checkbox"] {
+	margin: 0;
+}
+
+/* Author search + list */
+.pixellize-url-exporter-author-search {
+	width: 100%;
+	max-width: 400px;
+	margin-bottom: 8px;
+}
+
+.pixellize-url-exporter-author-list {
+	max-height: 220px;
+	overflow-y: auto;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 4px;
+	max-width: 400px;
+}
+
+.pixellize-url-exporter-author-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	font-size: 13px;
+	color: #1d2327;
+	cursor: pointer;
+	border-radius: 3px;
+}
+
+.pixellize-url-exporter-author-item:hover {
+	background: #f6f7f7;
+}
+
+.pixellize-url-exporter-author-item.is-hidden {
+	display: none;
+}
+
+.pixellize-url-exporter-author-item input[type="checkbox"] {
+	margin: 0;
+}
+
+.pixellize-url-exporter-empty {
+	margin: 12px;
+	color: #646970;
+	font-style: italic;
+	font-size: 13px;
+	text-align: center;
+}
+
+.pixellize-url-exporter-help {
+	margin: 6px 0 0;
+	font-size: 12px;
+	color: #646970;
+}
+
+/* Number input */
+.pixellize-url-exporter-subcontrol input[type="number"] {
+	width: 120px;
+}
+
+/* Sticky action bar with row count */
+.pixellize-url-exporter-actionbar {
+	position: sticky;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 24px -28px -24px;
+	padding: 14px 28px;
+	background: #fff;
+	border-top: 1px solid #dcdcde;
+	box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.04);
+	z-index: 10;
+}
+
+.pixellize-url-exporter-rowcount {
+	font-size: 13px;
+	color: #1d2327;
+	font-weight: 500;
+}
+
+.pixellize-url-exporter-rowcount.is-loading {
+	color: #646970;
+	font-style: italic;
+}
+
+.pixellize-url-exporter-rowcount.is-empty {
+	color: #d63638;
+}
+
+.pixellize-url-exporter-rowcount.is-error {
+	color: #d63638;
+	font-style: italic;
+}
+
+.pixellize-url-exporter-export-btn {
+	min-width: 140px;
+	font-weight: 600;
+}
+
+.pixellize-url-exporter-export-btn:disabled,
+.pixellize-url-exporter-export-btn.is-disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	.pixellize-url-exporter-row {
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	.pixellize-url-exporter-row-label {
+		flex: 0 0 auto;
+	}
+
+	.pixellize-url-exporter-subrow {
+		flex-direction: column;
+		gap: 6px;
+	}
+
+	.pixellize-url-exporter-sublabel {
+		flex: 0 0 auto;
+	}
+}
